@@ -1,0 +1,51 @@
+{
+  "users": [
+    {
+      "uid": "YASH DARJI",
+      "password": "bce056767d83cf11766e3691aa7f3ff6:124efb73fc05b0e9e26f9d15543e3398dd3ac32a00d5a61df5eb30dd716e656747e7bfce25a7a2a7f8c40615c6b843a9f5bde26a37d3523ede322a60711da350",
+      "createdAt": "2026-08-16T09:48:03.562Z"
+    },
+    {
+      "uid": "HARRY DARJI",
+      "password": "18d3903e57e8d2e29d6ef108d4c42846:89d238c4d4176d1e3e1994a7c071bf8ce46712d65562947ee5be3eaaeb7672f509bdd68a6e7a4220f3a97289ffe837cf6c222bcc7bd1596c6f8c641eba5c9933",
+      "createdAt": "2026-08-16T09:49:05.568Z"
+    },
+    {
+      "uid": "HARRY.DARJI",
+      "password": "c8b97a05e3b7f3ab2c3fde49645d1f75:8ccf30b7a0563650a807ee938382e9fe72ee01b1472a4eddd5059e2c2667807bda1a54de24a20fdd8dd6783fc57dfb111f3dec4204899d6318202d2ab4e6aa6f",
+      "createdAt": "2026-08-19T05:57:42.631Z"
+    }
+  ],
+  "friendRequests": [
+    {
+      "id": "a7e7351a-fc17-4f1f-a2d1-82b226a89c8d",
+      "from": "HARRY DARJI",
+      "to": "YASH DARJI",
+      "status": "accepted",
+      "createdAt": "2026-08-16T09:49:26.967Z"
+    }
+  ],
+  "friendships": [
+    {
+      "user1": "HARRY DARJI",
+      "user2": "YASH DARJI",
+      "createdAt": "2026-08-16T09:49:31.465Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "28566b01-c093-4e05-b16c-0076a5dbabc9",
+      "from": "HARRY DARJI",
+      "to": "YASH DARJI",
+      "message": "hi",
+      "time": "2026-08-16T10:03:42.487Z"
+    },
+    {
+      "id": "5fa7eca3-5ba2-4d0b-b8b2-2f5d4df4c2f3",
+      "from": "YASH DARJI",
+      "to": "HARRY DARJI",
+      "message": "ha bhai kya hai tu apna kam karna",
+      "time": "2026-08-25T06:14:28.932Z"
+    }
+  ]
+}
